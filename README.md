@@ -1,6 +1,6 @@
 ### Hi there, I'm [Gehan Sherif](https://github.com/GehanSherif) 👋
 
-I'm a master student at FAU. I've BSc in communications and information engineering from University of Science and Technology at [Zewail city](https://www.zewailcity.edu.eg/), Egypt. I'm interested in machine learning and artificial intelligence.
+I'm a master student at FAU (Germany). I've BSc in communications and information engineering from University of Science and Technology at [Zewail city](https://www.zewailcity.edu.eg/), Egypt. I'm interested in machine learning and artificial intelligence.
 
  **I am open to**:
 - any collobration work,
